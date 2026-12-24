@@ -1,5 +1,7 @@
 # HawkNet Relay
 
+> **Moved.** This project now lives in [`FRC2713/hawk-net/android/relay`](https://github.com/FRC2713/hawk-net/tree/main/android/relay), with its full history. This repo is archived; open issues and pull requests in [hawk-net](https://github.com/FRC2713/hawk-net). The privacy policy is now [here](https://github.com/FRC2713/hawk-net/blob/main/android/relay/PRIVACY.md).
+
 An open-source, offline Bluetooth Low Energy **Relay Peer** app for Android 12+ (`minSdk 31`) that expands the [HawkNet](https://github.com/FRC2713/hawk-net) venue Mesh at FRC competitions.
 
 Install it on mentor phones, parent phones, or spare pit tablets to help nearby teams pass encrypted scouting Records across the stands—without Wi-Fi, cellular data, or reading a single byte of any team's data.
